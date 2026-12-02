@@ -1,7 +1,7 @@
 import { articles } from "@/data/articles";
 import type { MetadataRoute } from "next";
 
-const BASE_URL = "https://writeanything.com";
+const BASE_URL = "https://symbol-copy-past.vercel.app";
 
 export default function sitemap(): MetadataRoute.Sitemap {
   const now = new Date();

@@ -9,6 +9,6 @@ export default function robots(): MetadataRoute.Robots {
         disallow: ["/api/", "/_next/"],
       },
     ],
-    sitemap: "https://writeanything.com/sitemap.xml",
+    sitemap: "https://symbol-copy-past.vercel.app/sitemap.xml",
   };
 }

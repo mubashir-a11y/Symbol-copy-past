@@ -198,7 +198,7 @@ export default async function ArticlePage({ params }: { params: Promise<{ slug: 
     publisher: { "@type": "Organization", name: "WriteAnything" },
     mainEntityOfPage: {
       "@type": "WebPage",
-      "@id": `https://writeanything.com/blog/${slug}`,
+      "@id": `https://symbol-copy-past.vercel.app/blog/${slug}`,
     },
   };
 
@@ -206,8 +206,8 @@ export default async function ArticlePage({ params }: { params: Promise<{ slug: 
     "@context": "https://schema.org",
     "@type": "BreadcrumbList",
     itemListElement: [
-      { "@type": "ListItem", position: 1, name: "Home", item: "https://writeanything.com" },
-      { "@type": "ListItem", position: 2, name: "Guides", item: "https://writeanything.com/blog" },
+      { "@type": "ListItem", position: 1, name: "Home", item: "https://symbol-copy-past.vercel.app" },
+      { "@type": "ListItem", position: 2, name: "Guides", item: "https://symbol-copy-past.vercel.app/blog" },
       { "@type": "ListItem", position: 3, name: article.title },
     ],
   };

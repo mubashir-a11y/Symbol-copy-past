@@ -45,14 +45,14 @@ const websiteSchema = {
   "@context": "https://schema.org",
   "@type": "WebSite",
   name: "WriteAnything",
-  url: "https://writeanything.com",
+  url: "https://symbol-copy-past.vercel.app",
   description:
     "Copy symbols with one click or find keyboard shortcuts for Windows, Mac, Word, and Google Docs.",
   potentialAction: {
     "@type": "SearchAction",
     target: {
       "@type": "EntryPoint",
-      urlTemplate: "https://writeanything.com/tools/copy-paste-symbols?q={search_term_string}",
+      urlTemplate: "https://symbol-copy-past.vercel.app/tools/copy-paste-symbols?q={search_term_string}",
     },
     "query-input": "required name=search_term_string",
   },
